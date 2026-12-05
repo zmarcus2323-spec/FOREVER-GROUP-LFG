@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Forever Group Prioritizer
+## Notes: Sorts and filters the Looking For Group list by the roles you need, and whispers the dungeon when you invite.
+## Author: You
+## Version: 3.6.1
+## SavedVariables: FGP_DB
+
+ForeverGroupPrioritizer.lua
